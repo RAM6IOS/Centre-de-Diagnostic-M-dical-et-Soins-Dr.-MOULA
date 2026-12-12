@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Équipe Médicale — Centre Dr. MOULA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="08a5ef406b63e881===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#13294B',
+        'brand-sage-teal': '#7BA596',
+        'success': '#0F766E',
+        'warning': '#B45309',
+        'light-primary': '#001432',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#13294B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006A67',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D6F5F3',
+        'light-on-secondary-container': '#003736',
+        'light-tertiary': '#33476A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1B1B1E',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F8FA',
+        'light-surface-container': '#EEF2F6',
+        'light-surface-container-high': '#E4E9F0',
+        'light-on-surface': '#1B1B1E',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#D5DAE2',
+        'dark-primary': '#B2C7F1',
+        'dark-on-primary': '#001432',
+        'dark-primary-container': '#13294B',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#72D7D3',
+        'dark-on-secondary': '#003736',
+        'dark-secondary-container': '#00504E',
+        'dark-on-secondary-container': '#D6F5F3',
+        'dark-tertiary': '#97ACD5',
+        'dark-on-tertiary': '#021B3D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0F141C',
+        'dark-on-background': '#E3E6EC',
+        'dark-surface': '#0F141C',
+        'dark-surface-container-lowest': '#0A0E14',
+        'dark-surface-container-low': '#161C26',
+        'dark-surface-container': '#1D2532',
+        'dark-surface-container-high': '#263040',
+        'dark-on-surface': '#E3E6EC',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9099',
+        'dark-outline-variant': '#303846',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant bg-light-surface">
+      <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
+        <a href="../accueil/Accueil.html" class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBt1_vPOdyWPRWe3L1i_jCD7n3SMT7Pgnzk1_voVmEfLgwDVbhlwNEKWW3HEedU6g_S9AQQ-Ts9YjioubAfjzAEOU_6kZRMelYFhkmL-ZbfhVoUBXCow0ilzlKVNUZ08bJQ_1UVM8oVmXA-01Fza7dlnk32rt6KgO0OhP-aq359RTxZ1EaXx9pi6FyDzFrHlO691NnX1mThOQEwdj-6YIb9rslvqf7w3vplMHVn0kOx6A27ASqIe76CYQ" alt="Logo Centre Dr. MOULA" class="h-11 w-11 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="3616c7c67ed9ad45===../../uploads/313119368_106376578950498_84882850451006-026e9f.jpg">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-primary">Centre Dr. MOULA</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Ouled Yaich, Blida</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-6">
+          <a href="../accueil/Accueil.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Accueil</a>
+          <a href="../specialites/SpecialitesMedicales.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Spécialités</a>
+          <a href="../diagnostic/DiagnosticImagerie.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Diagnostic</a>
+          <a href="../equipe/EquipeMedicale.html" class="font-label text-label-lg text-light-secondary border-b-2 border-light-secondary pb-1">Équipe médicale</a>
+          <a href="../contact/ContactAcces.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-low p-1" role="group" aria-label="Choix de la langue">
+            <button type="button" class="rounded-full bg-light-primary px-3 py-1 font-label text-label-sm text-light-on-primary">FR</button>
+            <button type="button" class="rounded-full px-3 py-1 font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">AR</button>
+            <button type="button" class="rounded-full px-3 py-1 font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">EN</button>
+          </div>
+
+          <a href="../rendez-vous/PrendreRendezVous.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-2 rounded bg-light-primary px-5 py-2.5 text-light-on-primary transition-colors duration-state-change hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Prendre rendez-vous</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low py-12">
+        <div class="mx-auto max-w-7xl px-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div class="flex flex-col gap-3">
+            <h1 class="font-display text-display-md-mobile lg:text-display-md text-light-primary">Annuaire des Médecins &amp; Pôles</h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+              Retrouvez nos médecins spécialistes par discipline. Les jours et horaires de consultation sont communiqués et confirmés directement par le secrétariat médical.
+            </p>
+          </div>
+          <div class="w-full md:w-72">
+            <label for="filter-spec" class="sr-only">Filtrer par spécialité</label>
+            <select id="filter-spec" class="w-full rounded border border-light-outline-variant bg-light-surface px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:ring-1 focus:ring-light-secondary">
+              <option value="all">Toutes les spécialités</option>
+              <option value="Pédiatrie">Pédiatrie</option>
+              <option value="Gynécologie">Gynécologie</option>
+              <option value="Cardiologie">Cardiologie</option>
+              <option value="Orthopédie">Orthopédie</option>
+              <option value="Médecine Interne">Médecine Interne</option>
+              <option value="ORL">ORL</option>
+              <option value="Gastro-entérologie">Gastro-entérologie</option>
+              <option value="Médecine Dentaire">Médecine Dentaire</option>
+              <option value="Pneumologie">Pneumologie</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Directory Grid -->
+      <section class="bg-light-surface py-16">
+        <div id="doctors-grid" class="mx-auto max-w-7xl px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+
+          <article data-spec="Pédiatrie" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Pédiatrie</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Pédiatrie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Gynécologie" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Gynécologie</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Gynécologie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Cardiologie" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Cardiologie</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Cardiologie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Orthopédie" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Orthopédie</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Orthopédie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Médecine Interne" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Médecine Interne</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Médecine Interne</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="ORL" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en ORL</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Oto-rhino-laryngologie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Gastro-entérologie" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Gastro-entérologie</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Gastro-entérologie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Médecine Dentaire" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Chirurgien-Dentiste</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Médecine Dentaire</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-spec="Pneumologie" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex h-full flex-col justify-between gap-4 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-6">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-start justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Spécialiste en Pneumologie</h2>
+                  <p class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Pneumologie</p>
+                </div>
+                <span class="rounded-full bg-light-secondary-container px-3 py-1 font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Sur rendez-vous</span>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Disponibilité : confirmée par le secrétariat selon votre date souhaitée.</p>
+            </div>
+            <footer class="pt-3 border-t border-light-outline-variant">
+              <a href="../rendez-vous/PrendreRendezVous.html" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary hover:text-light-secondary">
+                <span data-design-text-token="label-lg">Demander un rendez-vous</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 py-12 md:grid-cols-3">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBt1_vPOdyWPRWe3L1i_jCD7n3SMT7Pgnzk1_voVmEfLgwDVbhlwNEKWW3HEedU6g_S9AQQ-Ts9YjioubAfjzAEOU_6kZRMelYFhkmL-ZbfhVoUBXCow0ilzlKVNUZ08bJQ_1UVM8oVmXA-01Fza7dlnk32rt6KgO0OhP-aq359RTxZ1EaXx9pi6FyDzFrHlO691NnX1mThOQEwdj-6YIb9rslvqf7w3vplMHVn0kOx6A27ASqIe76CYQ" alt="Logo Centre Dr. MOULA" class="h-10 w-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="3616c7c67ed9ad45===../../uploads/313119368_106376578950498_84882850451006-026e9f.jpg">
+            <span class="font-headline text-title-md text-light-primary">Centre Dr. MOULA</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">Centre de Diagnostic Médical et Soins pluridisciplinaire.</p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-light-primary">Adresse &amp; Contact</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">182 Rue du 17 Septembre 1956, Ouled Yaich, Blida, Algérie</p>
+          <p class="font-mono text-mono-sm text-light-primary">Secrétariat : +213 (0) 25 XX XX XX</p>
+          <p class="font-mono text-mono-sm text-light-secondary">WhatsApp : +213 (0) 550 XX XX XX</p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-light-primary">Navigation</h3>
+          <div class="grid grid-cols-2 gap-2 font-body text-body-md text-light-on-surface-variant">
+            <a href="../specialites/SpecialitesMedicales.html" class="hover:text-light-primary">Spécialités</a>
+            <a href="../diagnostic/DiagnosticImagerie.html" class="hover:text-light-primary">Diagnostic</a>
+            <a href="../equipe/EquipeMedicale.html" class="hover:text-light-primary">Équipe médicale</a>
+            <a href="../rendez-vous/PrendreRendezVous.html" class="hover:text-light-primary">Rendez-vous</a>
+            <a href="../contact/ContactAcces.html" class="hover:text-light-primary">Contact &amp; Plan</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const filterSelect = document.getElementById('filter-spec');
+    const cards = document.querySelectorAll('#doctors-grid article');
+    if (filterSelect) {
+      filterSelect.addEventListener('change', () => {
+        const val = filterSelect.value;
+        cards.forEach(c => {
+          c.hidden = val !== 'all' && c.getAttribute('data-spec') !== val;
+        });
+      });
+    }
+  </script>
+
+
+</body></html>

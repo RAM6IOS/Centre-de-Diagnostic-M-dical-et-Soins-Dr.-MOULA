@@ -1,0 +1,6 @@
+{
+  "name": "Centre Dr. MOULA",
+  "description": "Centre de Diagnostic Médical et Soins Dr. MOULA à Ouled Yaich, Blida — Consultations spécialisées, imagerie médicale et analyses biologiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
